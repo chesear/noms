@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "noms"
+version = "0.1.0"
+description = "Menu planner - meal suggestions from your pantry ingredients"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=0.40"]
+
+[project.scripts]
+noms = "noms.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["noms*"]
